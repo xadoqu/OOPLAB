@@ -2,5 +2,6 @@
   <Project Path="Labs/Lab1/Lab1.csproj" />
   <Project Path="Labs/Lab2/Lab2.csproj" />
   <Project Path="Labs/Lab3/Lab3.csproj" />
+  <Project Path="Labs/Lab4/Lab4.csproj" Id="163e991d-4930-4a26-8429-4ca50c469301" />
   <Project Path="RGR/RGR.csproj" Id="ec4e4a4b-0747-438e-9ff4-902ecb37ce67" />
 </Solution>
