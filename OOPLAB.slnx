@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/Lab6/">
+    <Project Path="Labs/Lab6/Lab6/Lab6.csproj" Id="a28ba65f-00fe-4985-8d01-3ab7e54457e9" />
+    <Project Path="Labs/Lab6/Object2/Object2.csproj" Id="05b02c99-30f7-46ee-aac6-b38004393f5a" />
+    <Project Path="Labs/Lab6/Object3/Object3.csproj" Id="c8ac191c-e385-4ec0-93c5-d6dd58e409ff" />
+  </Folder>
   <Project Path="Labs/Lab1/Lab1.csproj" />
   <Project Path="Labs/Lab2/Lab2.csproj" />
   <Project Path="Labs/Lab3/Lab3.csproj" />
